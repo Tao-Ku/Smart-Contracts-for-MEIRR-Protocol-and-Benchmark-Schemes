@@ -1,6 +1,6 @@
 # Smart Contracts for MEIRR Protocol and Benchmark Schemes
 
-This repository hosts the Solidity smart contract implementations, deterministic cryptographic helper utilities, adversarial regression test vectors, and Remix IDE gas measurement logs evaluated in our research paper, **"Micropayment to Ethereum with Instant Redemption and Remittance Using Blockchain and Merkle Trees" (MEIRR)** (*FinTech*, MDPI, Manuscript ID: `fintech-4660494`). To ensure a fair, apples-to-apples evaluation of EVM gas consumption, all three contracts—the proposed MEIRR and the two baselines (PayMerkle and EthWord)—are implemented under the exact same security boundaries, including full collateral escrow verification, reentrancy protection, expiration checks, and standard `.call` ETH remittance.
+This repository hosts the Solidity smart contract implementations, deterministic cryptographic helper utilities, adversarial regression test vectors, and Remix IDE gas measurement logs evaluated in our research paper, **"Micropayment to Ethereum with Instant Redemption and Remittance Using Blockchain and Merkle Trees" (MEIRR)**. To ensure a fair, apples-to-apples evaluation of EVM gas consumption, all three contracts—the proposed MEIRR and the two baselines (PayMerkle and EthWord)—are implemented under the exact same security boundaries, including full collateral escrow verification, reentrancy protection, expiration checks, and standard `.call` ETH remittance.
 
 ---
 
